@@ -2,39 +2,42 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
+
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover">
 
 <title>Grammar Games</title>
 
 <style>
+
 :root {
-    --bg: #faf3e8;
-    --card: #fff;
-    --ink: #2b2233;
-    --mut: #6d6377;
-    --pri: #9b5f98;
-    --line: #e6dcef;
+    --bg:#faf3e8;
+    --card:#fff;
+    --ink:#2b2233;
+    --mut:#6d6377;
+    --pri:#9b5f98;
+    --line:#e6dcef;
 }
 
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme:dark) {
     :root {
-        --bg: #1d1722;
-        --card: #2a2230;
-        --ink: #f3ecf7;
-        --mut: #b8abc4;
-        --pri: #c48cc0;
-        --line: #41364a;
-        color-scheme: dark;
+        --bg:#1d1722;
+        --card:#2a2230;
+        --ink:#f3ecf7;
+        --mut:#b8abc4;
+        --pri:#c48cc0;
+        --line:#41364a;
+        color-scheme:dark;
     }
 }
 
 * {
-    box-sizing: border-box;
+    box-sizing:border-box;
 }
 
 body {
-    margin: 0;
+    margin:0;
     background:
         radial-gradient(
             circle at 15% 0%,
@@ -43,144 +46,232 @@ body {
         ),
         var(--bg);
 
-    color: var(--ink);
-    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    line-height: 1.5;
-    min-height: 100vh;
-
-    padding:
-        env(safe-area-inset-top, 0px)
-        0
-        env(safe-area-inset-bottom, 0px);
+    color:var(--ink);
+    font-family:"Segoe UI",Tahoma,Arial,sans-serif;
+    line-height:1.5;
+    min-height:100vh;
+    padding:env(safe-area-inset-top,0px)
+            0
+            env(safe-area-inset-bottom,0px);
 }
 
 .wrap {
-    max-width: 560px;
-    margin: 0 auto;
-    padding: 16px;
+    max-width:560px;
+    margin:0 auto;
+    padding:16px;
 }
 
+/* Header */
+
 .hero {
-    background: linear-gradient(135deg, #9b5f98, #6a3b8a);
-    color: #fff;
-    border-radius: 22px;
-    padding: 22px 16px;
-    text-align: center;
-    box-shadow: 0 10px 28px rgba(106,59,138,.35);
+    background:linear-gradient(135deg,#9b5f98,#6a3b8a);
+    color:#fff;
+    border-radius:22px;
+    padding:22px 16px;
+    text-align:center;
+    box-shadow:0 10px 28px rgba(106,59,138,.35);
 }
 
 .hero h1 {
-    margin: 4px 0;
-    font-size: 1.6rem;
+    margin:4px 0;
+    font-size:1.6rem;
 }
 
 .hero p {
-    margin: 4px 0 0;
-    opacity: .95;
+    margin:4px 0 0;
+    opacity:.95;
 }
 
-/* Category sections */
-
-.category {
-    margin-top: 28px;
-}
-
-.category-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    margin-bottom: 12px;
-    padding: 0 2px 10px;
-    border-bottom: 1px solid var(--line);
-}
-
-.category-heading h2 {
-    margin: 0;
-    font-size: 1.25rem;
-    font-weight: 800;
-    color: var(--ink);
-}
-
-.category-count {
-    font-size: .75rem;
-    color: var(--mut);
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 20px;
-    padding: 4px 10px;
-    white-space: nowrap;
-}
-
-.category-description {
-    color: var(--mut);
-    font-size: .88rem;
-    margin: 0 2px 14px;
-}
-
-/* Game and activity cards */
+/* Cards */
 
 .gc {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-top: 10px solid;
-    border-radius: 20px;
-    padding: 16px;
-    margin: 14px 0;
-    text-decoration: none;
-    color: var(--ink);
-    box-shadow: 0 8px 24px rgba(80,40,100,.12);
-    transition: transform .2s ease, box-shadow .2s ease;
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-top:10px solid;
+    border-radius:20px;
+    padding:16px;
+    margin:14px 0;
+    text-decoration:none;
+    color:var(--ink);
+    box-shadow:0 8px 24px rgba(80,40,100,.12);
+    transition:transform .2s, box-shadow .2s;
 }
 
 a.gc:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 12px 28px rgba(80,40,100,.18);
+    transform:translateY(-3px);
+    box-shadow:0 12px 28px rgba(80,40,100,.18);
 }
 
 a.gc:active {
-    transform: scale(.98);
+    transform:scale(.98);
 }
 
 .gc .t {
-    font-size: 1.2rem;
-    font-weight: 800;
+    font-size:1.2rem;
+    font-weight:800;
 }
 
 .gc .s {
-    color: var(--mut);
-    font-size: .95rem;
+    color:var(--mut);
+    font-size:.95rem;
 }
 
 .gc .g {
-    margin-top: 6px;
-    font-weight: 700;
-    color: var(--pri);
+    margin-top:6px;
+    font-weight:700;
+    color:var(--pri);
+}
+
+/* Games folder */
+
+.folder-card {
+    cursor:pointer;
+}
+
+.folder-header {
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.folder-icon {
+    font-size:2.8rem;
+    flex-shrink:0;
+}
+
+.folder-info {
+    flex:1;
+}
+
+.folder-arrow {
+    color:var(--pri);
+    font-size:1.6rem;
+    font-weight:700;
+}
+
+.folder-tags {
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin-top:12px;
+}
+
+.folder-tags span {
+    background:var(--bg);
+    border:1px solid var(--line);
+    color:var(--mut);
+    border-radius:8px;
+    padding:4px 9px;
+    font-size:.75rem;
+    font-weight:600;
+}
+
+/* Page navigation */
+
+.page-view[hidden] {
+    display:none !important;
+}
+
+.page-view:not([hidden]) {
+    animation:appear .25s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity:0;
+        transform:translateY(6px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.back-button {
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:16px;
+    padding:9px 15px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:12px;
+    color:var(--pri);
+    font-family:inherit;
+    font-size:.9rem;
+    font-weight:700;
+    cursor:pointer;
+    text-decoration:none;
+}
+
+.back-button:hover {
+    border-color:var(--pri);
+}
+
+/* Section heading */
+
+.section-heading {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin:24px 2px 10px;
+}
+
+.section-heading h2 {
+    font-size:1.1rem;
+    margin:0;
+}
+
+.section-heading span {
+    font-size:.8rem;
+    color:var(--mut);
 }
 
 /* Footer */
 
+.footer {
+    text-align:center;
+    margin-top:28px;
+    padding:20px 0 10px;
+    border-top:1px solid var(--line);
+}
+
+.contact-link {
+    display:inline-block;
+    padding:10px 24px;
+    background:var(--card);
+    color:var(--pri);
+    border:1px solid var(--line);
+    border-radius:14px;
+    text-decoration:none;
+    font-size:.95rem;
+    font-weight:700;
+    transition:background .2s,color .2s;
+}
+
+.contact-link:hover {
+    background:var(--pri);
+    color:#fff;
+}
+
 .note {
-    text-align: center;
-    font-size: .85rem;
-    color: var(--mut);
-    font-weight: 700;
-    margin-top: 28px;
+    text-align:center;
+    font-size:.85rem;
+    color:var(--mut);
+    font-weight:700;
+    margin-top:14px;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .gc {
-        transition: none;
-    }
-
-    a.gc:hover,
-    a.gc:active {
-        transform: none;
+@media (prefers-reduced-motion:reduce) {
+    * {
+        animation:none !important;
+        transition:none !important;
     }
 }
+
 </style>
 
 <link rel="stylesheet" href="stationery.css">
@@ -192,32 +283,194 @@ a.gc:active {
 
 <div class="wrap">
 
-    <!-- PAGE HEADER -->
+    <!-- ================================= -->
+    <!-- HOMEPAGE                          -->
+    <!-- ================================= -->
 
-    <div class="hero">
-        <h1>🎮 Grammar Games</h1>
-        <p>Choose, play, learn, and become a star! ⭐🏆</p>
-    </div>
+    <main id="homeView" class="page-view">
 
+        <div class="hero">
 
-    <!-- ================================== -->
-    <!-- CATEGORY 1: GAMES                  -->
-    <!-- ================================== -->
+            <h1>✨ English Learning Hub</h1>
 
-    <section class="category" id="games">
+            <p>
+                Choose, play, learn, and become a star! ⭐🏆
+            </p>
 
-        <div class="category-heading">
-            <h2>🎮 Games</h2>
-            <span class="category-count">6 activities</span>
         </div>
 
-        <p class="category-description">
-            Learn English through games, challenges, and adventures.
-        </p>
+        <div class="section-heading">
+            <h2>Explore &amp; Learn</h2>
+        </div>
 
         <div class="game-shelf">
 
-            <!-- Unit 4 -->
+            <!-- GAMES VIRTUAL FOLDER -->
+
+            <a class="gc folder-card"
+               href="#games"
+               style="border-top-color:#9b5f98">
+
+                <div class="folder-header">
+
+                    <div class="folder-icon">📂</div>
+
+                    <div class="folder-info">
+
+                        <span class="t">
+                            🎮 Games
+                        </span>
+
+                        <div class="s">
+                            Explore our collection of interactive
+                            English grammar games and adventures.
+                        </div>
+
+                    </div>
+
+                    <span class="folder-arrow">›</span>
+
+                </div>
+
+                <div class="folder-tags">
+
+                    <span>🏁 Racing</span>
+                    <span>🦅 Adventure</span>
+                    <span>🎣 Fishing</span>
+                    <span>🌱 Farming</span>
+                    <span>🏰 Challenges</span>
+
+                </div>
+
+                <span class="g">
+                    Open Games · 6 collections →
+                </span>
+
+            </a>
+
+
+            <!-- SPEED READER -->
+
+            <a class="gc"
+               href="speed-reader/index.html"
+               style="border-top-color:#4a90e2">
+
+                <span class="t">
+                    ⚡ Fun Speed Reader
+                </span>
+
+                <span class="s">
+                    Practice reading faster and more
+                    confidently, one word at a time.
+                </span>
+
+                <span class="g">▶ Launch</span>
+
+            </a>
+
+
+            <!-- GRAMMAR BUILDER -->
+
+            <a class="gc"
+               href="grammar/index.html"
+               style="border-top-color:#a259ff">
+
+                <span class="t">
+                    🧠 Grammar &amp; Vocabulary Builder
+                </span>
+
+                <span class="s">
+                    Interactive grammar and vocabulary
+                    practice to strengthen your language
+                    foundation.
+                </span>
+
+                <span class="g">▶ Launch</span>
+
+            </a>
+
+
+            <!-- MICROSOFT READING COACH -->
+
+            <a class="gc"
+               href="https://coach.microsoft.com/en-us"
+               target="_blank"
+               rel="noopener noreferrer"
+               style="border-top-color:#00a4ef">
+
+                <span class="t">
+                    📖 Microsoft Reading Coach
+                </span>
+
+                <span class="s">
+                    Personalized reading practice to
+                    improve fluency, pronunciation,
+                    and confidence.
+                </span>
+
+                <span class="g">
+                    ↗ Visit Reading Coach
+                </span>
+
+            </a>
+
+
+            <!-- LISTENING LOUNGE -->
+
+            <div class="gc"
+                 style="border-top-color:#8d92a0">
+
+                <span class="t">
+                    🎧 Listening Lounge
+                </span>
+
+                <span class="s">
+                    Future space for listening exercises
+                    and pronunciation games.
+                </span>
+
+                <span class="g">
+                    ⏳ Coming Soon
+                </span>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================================= -->
+    <!-- GAMES FOLDER VIEW                 -->
+    <!-- ================================= -->
+
+    <main id="gamesView" class="page-view" hidden>
+
+        <a href="#home" class="back-button">
+            ← Back to Home
+        </a>
+
+        <div class="hero">
+
+            <h1>🎮 Grammar Games</h1>
+
+            <p>
+                Choose your game and become a star! ⭐🏆
+            </p>
+
+        </div>
+
+        <div class="section-heading">
+
+            <h2>Game Collection</h2>
+
+            <span>6 collections</span>
+
+        </div>
+
+        <div class="game-shelf">
+
+            <!-- UNIT 4 -->
 
             <a class="gc"
                href="unit4.html"
@@ -228,8 +481,9 @@ a.gc:active {
                 </span>
 
                 <span class="s">
-                    This / That • Imperatives • Possessives •
-                    Whose • One/Ones • Too/Enough
+                    This / That • Imperatives •
+                    Possessives • Whose •
+                    One/Ones • Too/Enough
                 </span>
 
                 <span class="g">
@@ -239,7 +493,7 @@ a.gc:active {
             </a>
 
 
-            <!-- Unit 5 -->
+            <!-- UNIT 5 -->
 
             <a class="gc"
                href="unit5.html"
@@ -250,17 +504,19 @@ a.gc:active {
                 </span>
 
                 <span class="s">
-                    Reflexive Pronouns • Because / So • So / Neither
+                    Reflexive Pronouns •
+                    Because / So • So / Neither
                 </span>
 
                 <span class="g">
-                    🦅 Falcon Flight • 🏰 Defend the Fortress
+                    🦅 Falcon Flight •
+                    🏰 Defend the Fortress
                 </span>
 
             </a>
 
 
-            <!-- Unit 5B -->
+            <!-- UNIT 5B -->
 
             <a class="gc"
                href="unit5b.html"
@@ -276,13 +532,15 @@ a.gc:active {
                 </span>
 
                 <span class="g">
-                    🚶‍♀️ Walk to the Goal • 🎣 Go Fishing • 🌴 Plant the Field
+                    🚶‍♀️ Walk to the Goal •
+                    🎣 Go Fishing •
+                    🌴 Plant the Field
                 </span>
 
             </a>
 
 
-            <!-- NEW GAME: Grammar Adventure -->
+            <!-- NEW GRAMMAR ADVENTURE GAME -->
 
             <a class="gc"
                href="https://ornate-douhua-7694e5.netlify.app/"
@@ -295,9 +553,10 @@ a.gc:active {
                 </span>
 
                 <span class="s">
-                    Explore, go fishing, and grow your farm
-                    while practicing English grammar through
-                    a fun interactive adventure.
+                    Explore the world, go fishing,
+                    and grow your farm while practicing
+                    English grammar through an
+                    interactive adventure.
                 </span>
 
                 <span class="g">
@@ -307,7 +566,7 @@ a.gc:active {
             </a>
 
 
-            <!-- Online Game 1 -->
+            <!-- ONLINE GAME 1 -->
 
             <a class="gc"
                href="https://lustrous-strudel-533903.netlify.app/"
@@ -330,7 +589,7 @@ a.gc:active {
             </a>
 
 
-            <!-- Online Game 2 -->
+            <!-- ONLINE GAME 2 -->
 
             <a class="gc"
                href="https://comfy-sunflower-cd710c.netlify.app/"
@@ -354,144 +613,63 @@ a.gc:active {
 
         </div>
 
-    </section>
+    </main>
 
 
-    <!-- ================================== -->
-    <!-- CATEGORY 2: LANGUAGE PRACTICE      -->
-    <!-- ================================== -->
+    <!-- ================================= -->
+    <!-- SHARED FOOTER                     -->
+    <!-- ================================= -->
 
-    <section class="category" id="practice">
+    <footer class="footer">
 
-        <div class="category-heading">
-            <h2>📚 Reading &amp; Language Practice</h2>
-            <span class="category-count">3 activities</span>
-        </div>
+        <a href="contact.html" class="contact-link">
+            💌 Contact Us
+        </a>
 
-        <p class="category-description">
-            Build your reading, grammar, vocabulary, and pronunciation skills.
+        <p class="note">
+            Prepared by Mashael Al-Enezi
         </p>
 
-        <div class="game-shelf">
-
-            <!-- Speed Reader -->
-
-            <a class="gc"
-               href="speed-reader/index.html"
-               style="border-top-color:#4a90e2">
-
-                <span class="t">
-                    ⚡ Fun Speed Reader
-                </span>
-
-                <span class="s">
-                    Practice reading faster and more confidently,
-                    one word at a time.
-                </span>
-
-                <span class="g">
-                    ▶ Launch
-                </span>
-
-            </a>
-
-
-            <!-- Grammar and Vocabulary Builder -->
-
-            <a class="gc"
-               href="grammar/index.html"
-               style="border-top-color:#a259ff">
-
-                <span class="t">
-                    🧠 Grammar &amp; Vocabulary Builder
-                </span>
-
-                <span class="s">
-                    Interactive grammar and vocabulary practice
-                    to strengthen your language foundation.
-                </span>
-
-                <span class="g">
-                    ▶ Launch
-                </span>
-
-            </a>
-
-
-            <!-- Microsoft Reading Coach -->
-
-            <a class="gc"
-               href="https://coach.microsoft.com/en-us"
-               target="_blank"
-               rel="noopener noreferrer"
-               style="border-top-color:#00a4ef">
-
-                <span class="t">
-                    📖 Microsoft Reading Coach
-                </span>
-
-                <span class="s">
-                    Personalized reading practice to improve
-                    fluency, pronunciation, and confidence.
-                </span>
-
-                <span class="g">
-                    ↗ Visit Reading Coach
-                </span>
-
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================================== -->
-    <!-- CATEGORY 3: COMING SOON            -->
-    <!-- ================================== -->
-
-    <section class="category" id="coming-soon">
-
-        <div class="category-heading">
-            <h2>✨ Coming Soon</h2>
-        </div>
-
-        <p class="category-description">
-            More exciting ways to learn English!
-        </p>
-
-        <div class="game-shelf">
-
-            <div class="gc"
-                 style="border-top-color:#8d92a0">
-
-                <span class="t">
-                    🎧 Listening Lounge
-                </span>
-
-                <span class="s">
-                    Future space for listening exercises
-                    and pronunciation games.
-                </span>
-
-                <span class="g">
-                    ⏳ Coming Soon
-                </span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
-
-    <p class="note">
-        Prepared by Mashael Al-Enezi
-    </p>
+    </footer>
 
 </div>
+
+
+<!-- ===================================== -->
+<!-- JAVASCRIPT: VIRTUAL FOLDER NAVIGATION -->
+<!-- ===================================== -->
+
+<script>
+
+(function () {
+
+    var homeView = document.getElementById("homeView");
+    var gamesView = document.getElementById("gamesView");
+
+    function renderView() {
+
+        var isGames = window.location.hash === "#games";
+
+        homeView.hidden = isGames;
+        gamesView.hidden = !isGames;
+
+        document.title = isGames
+            ? "Grammar Games"
+            : "English Learning Hub";
+
+        window.scrollTo(0, 0);
+
+    }
+
+    // Handle folder navigation and browser back/forward.
+    window.addEventListener("hashchange", renderView);
+
+    // Restore the correct view when the page is loaded.
+    renderView();
+
+})();
+
+</script>
 
 </body>
 </html>
